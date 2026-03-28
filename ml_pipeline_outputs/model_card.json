@@ -1,0 +1,55 @@
+{
+  "n_rows": 1000,
+  "features_used": [
+    "Price",
+    "Rating",
+    "Review_Count",
+    "Description_Score",
+    "Total_Sizes",
+    "Available_Sizes_Count",
+    "Size_Availability_Ratio",
+    "User_Age",
+    "User_Past_Purchases",
+    "User_Clicks",
+    "User_Session_Time_s",
+    "Impressions",
+    "Brand",
+    "Category",
+    "Style_Attributes",
+    "Color",
+    "Season",
+    "Time_Period_Highest_Purchase",
+    "Customer_Reviews",
+    "Social_Media_Comments",
+    "feedback",
+    "Fashion_Magazines",
+    "Fashion_Influencers",
+    "User_Gender"
+  ],
+  "target": "Purchase_History",
+  "label_mapping": {
+    "Above Average": 0,
+    "Average": 1,
+    "Low": 2
+  },
+  "rf_baseline": {
+    "n_estimators": 200,
+    "class_weight": "balanced"
+  },
+  "grid_search_params": {
+    "clf__n_estimators": [
+      100,
+      300
+    ],
+    "clf__max_depth": [
+      null,
+      10,
+      30
+    ]
+  },
+  "best_params": {
+    "clf__max_depth": 10,
+    "clf__n_estimators": 300
+  },
+  "best_cv_score": 0.5342392915918587
+}
